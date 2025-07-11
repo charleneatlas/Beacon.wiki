@@ -28,6 +28,7 @@ RENA'S FEEDBACK
 * make it work on mobile app
 * felt clear what to do with inputs
 * explain the radiiErarth symbol and mass symbol, maybe hover to learn about it, or could be in legend
+* having the data down there is helpful because can see what the difference is between systems, you know something is changing
 * I like how clean design is. maybe legend on different tab or down on webpage
 * i really like the idea of having fully flegded contextual story included in some way. maybe a portion of the story is in each of the patterns. non chromonoglical story that gets pieced together.
 * so impressed
