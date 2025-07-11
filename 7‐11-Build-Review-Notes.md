@@ -13,5 +13,6 @@ Agenda:
 ** https://github.com/charleneatlas/Beacon/milestone/1
 ** Changing star color and lighting depending on star, maybe showing data about the star?
 * At the end (or start?) ask her to share her screen so you can see how renders on her end.
+* Ask thoughts on documenting process on a project page vs as one or more blog posts over time.
 
 RENA'S FEEDBACK
