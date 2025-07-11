@@ -22,3 +22,11 @@ toggling through cuz want to hear the sounds and the sounds are really nice
 i love the simplicity and that it is prose poetry almost, communicates idea really clearly, that connecting systems with melodies.
 bug - didn't redraw after resizing
 bug - part of webpage with instructions goes
+have a link about how many exoplanets are out there, maybe explanation page, how you came to data set
+Maybe have another version with another dataset with 5/6/7 exoplanets, something to be clear not all of them. having legend would be helpful.
+makes sense with short explanation and playing around with it.
+make it work on mobile app
+felt clear what to do with inputs
+explain the radiiErarth symbol and mass symbol, maybe hover to learn about it, or could be in legend
+I like how clean design is. maybe legend on different tab or down on webpage
+i really like the idea of having fully flegded contextual story included in some way. maybe a portion of the story is in each of the patterns. non chromonoglical story that gets pieced together.
