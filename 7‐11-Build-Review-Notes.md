@@ -8,5 +8,6 @@ Agenda:
 * Let her explore on her own
 * Ask for her feedback
 * Explain what planning to do next if want feedback on that
+** https://github.com/charleneatlas/Beacon/milestone/1
 
 RENA'S FEEDBACK
