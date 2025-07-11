@@ -17,3 +17,8 @@ Agenda:
 * Thoughts on supporting mobile use.
 
 RENA'S FEEDBACK
+oh my gosh i love this it's so nice
+toggling through cuz want to hear the sounds and the sounds are really nice
+i love the simplicity and that it is prose poetry almost, communicates idea really clearly, that connecting systems with melodies.
+bug - didn't redraw after resizing
+bug - part of webpage with instructions goes
